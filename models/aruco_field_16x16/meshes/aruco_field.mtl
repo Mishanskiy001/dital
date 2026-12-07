@@ -1,0 +1,9 @@
+# Matte diffuse material for Ogre 1.x and Ogre 2.x
+newmtl aruco_field_mat
+Ka 0.850000 0.850000 0.850000
+Kd 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ns 10.000000
+d 1.000000
+illum 1
+map_Kd aruco_field.png

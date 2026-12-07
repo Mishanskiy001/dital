@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="aruco_field_16x16">
+    <static>true</static>
+    <pose>0 0 0.002000 0 0 0</pose>
+    <link name="field_link">
+      <visual name="field_visual">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>model://aruco_field_16x16/meshes/aruco_field.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

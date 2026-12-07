@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>Инспекция ЛЭП</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-main">
+        <h1>Инспекция ЛЭП</h1>
+        <div class="controls">
+          <button id="btn-start" type="button" class="btn btn-start">Старт</button>
+          <button id="btn-stop" type="button" class="btn btn-stop" title="Прервать миссию и выполнить посадку">Стоп</button>
+          <button id="btn-kill" type="button" class="btn btn-kill" title="Аварийный принудительный дизарм">Kill switch</button>
+        </div>
+      </div>
+
+      <div class="telemetry-strip">
+        <span id="ws-indicator" class="ws-dot ws-offline" title="WebSocket: подключение..."></span>
+        <span class="status-group">
+          <span id="mission-state" class="state-badge state-idle">IDLE</span>
+          <span id="mission-phase" class="mono muted">IDLE</span>
+        </span>
+        <span id="mission-elapsed" class="mono">0.0 с</span>
+        <span id="drone-coords" class="mono">X: — &nbsp; Y: — &nbsp; Z: —</span>
+        <span class="status-counters">Опоры <strong id="towers-counter" class="mono">0/3</strong> • Изоляторы <strong id="insulators-counter" class="mono">0/12</strong></span>
+      </div>
+
+      <div id="action-banner" class="action-banner hidden"></div>
+    </header>
+
+    <main class="workspace">
+      <section class="panel map-panel">
+        <div class="panel-header">
+          <h2>2D-карта полигона (map)</h2>
+          <div class="toolbar">
+            <button id="btn-fit-lep" type="button" class="btn btn-tool">Фокус на ЛЭП</button>
+            <button id="btn-fit-field" type="button" class="btn btn-tool">Всё поле 18×18 м</button>
+            <button id="btn-toggle-aruco" type="button" class="btn btn-tool active">Слой ArUco</button>
+          </div>
+        </div>
+
+        <div class="canvas-wrap" id="canvas-wrap">
+          <canvas id="map-canvas"></canvas>
+          <div id="cursor-coords" class="cursor-coords mono">X: 0.00 м, Y: 0.00 м</div>
+        </div>
+
+        <footer class="map-legend">
+          <span class="legend-title">Легенда:</span>
+          <span class="legend-item"><span class="swatch swatch-black"></span>Чёрный = Исправен</span>
+          <span class="legend-item"><span class="swatch swatch-brown"></span>Коричневый = Износ</span>
+          <span class="legend-item"><span class="swatch swatch-red"></span>Красный = Дефект</span>
+          <span class="legend-item"><span class="swatch-line swatch-wire"></span>Провода ЛЭП</span>
+          <span class="legend-item"><span class="swatch-line swatch-trail"></span>Трек дрона</span>
+        </footer>
+      </section>
+
+      <aside class="right-column">
+        <section class="panel table-panel">
+          <div class="panel-header">
+            <h2>Обнаруженные изоляторы</h2>
+          </div>
+
+          <div class="summary-bar">
+            <div class="summary-item">
+              <span>Всего</span>
+              <strong id="cnt-total" class="mono">0/12</strong>
+            </div>
+            <div class="summary-item">
+              <span class="swatch swatch-black"></span>
+              <span>Исправен</span>
+              <strong id="cnt-ok" class="mono">0</strong>
+            </div>
+            <div class="summary-item">
+              <span class="swatch swatch-brown"></span>
+              <span>Износ</span>
+              <strong id="cnt-wear" class="mono">0</strong>
+            </div>
+            <div class="summary-item">
+              <span class="swatch swatch-red"></span>
+              <span>Дефект</span>
+              <strong id="cnt-defect" class="mono">0</strong>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="insulators-table">
+              <thead>
+                <tr>
+                  <th>Опора</th>
+                  <th>Коорд. (x, y)</th>
+                  <th>№</th>
+                  <th>Цвет</th>
+                  <th>Состояние</th>
+                </tr>
+              </thead>
+              <tbody id="insulators-tbody">
+                <tr class="empty-row">
+                  <td colspan="5">Ожидание данных из ROS-топика /insulators...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel topic-panel">
+          <div class="panel-header">
+            <div class="topic-title">
+              <h2>Топик <span class="mono">/insulators</span></h2>
+              <span id="insulators-updated-at" class="panel-meta mono">Нет сообщений</span>
+            </div>
+            <div class="toolbar">
+              <button id="btn-copy-json" type="button" class="btn btn-tool btn-sm">Копировать</button>
+              <button id="btn-toggle-json" type="button" class="btn btn-tool btn-sm">Свернуть</button>
+            </div>
+          </div>
+
+          <div id="json-body" class="json-body">
+            <pre id="insulators-raw-json" class="raw-json mono">{}</pre>
+          </div>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

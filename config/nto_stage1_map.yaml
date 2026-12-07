@@ -1,0 +1,2561 @@
+name: nto_stage1_map
+frame_id: map
+dict: 4X4_1000
+default_size: 0.36
+markers:
+- id: 0
+  pose:
+    x: -0.055
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_0
+  size: 0.12
+- id: 1
+  pose:
+    x: -0.5
+    y: -0.5
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_1
+- id: 2
+  pose:
+    x: 0.5
+    y: -0.5
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_2
+- id: 3
+  pose:
+    x: 0.5
+    y: 0.5
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_3
+- id: 4
+  pose:
+    x: -0.5
+    y: 0.5
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_4
+- id: 5
+  pose:
+    x: -9.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_5
+- id: 6
+  pose:
+    x: -8.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_6
+- id: 7
+  pose:
+    x: -7.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_7
+- id: 8
+  pose:
+    x: -6.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_8
+- id: 9
+  pose:
+    x: -5.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_9
+- id: 10
+  pose:
+    x: -4.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_10
+- id: 11
+  pose:
+    x: -3.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_11
+- id: 12
+  pose:
+    x: -2.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_12
+- id: 13
+  pose:
+    x: -1.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_13
+- id: 14
+  pose:
+    x: 0.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_14
+- id: 15
+  pose:
+    x: 1.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_15
+- id: 16
+  pose:
+    x: 2.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_16
+- id: 17
+  pose:
+    x: 3.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_17
+- id: 18
+  pose:
+    x: 4.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_18
+- id: 19
+  pose:
+    x: 5.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_19
+- id: 20
+  pose:
+    x: 6.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_20
+- id: 21
+  pose:
+    x: 7.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_21
+- id: 22
+  pose:
+    x: 8.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_22
+- id: 23
+  pose:
+    x: 9.0
+    y: -9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_23
+- id: 24
+  pose:
+    x: -9.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_24
+- id: 25
+  pose:
+    x: -8.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_25
+- id: 26
+  pose:
+    x: -7.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_26
+- id: 27
+  pose:
+    x: -6.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_27
+- id: 28
+  pose:
+    x: -5.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_28
+- id: 29
+  pose:
+    x: -4.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_29
+- id: 30
+  pose:
+    x: -3.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_30
+- id: 31
+  pose:
+    x: -2.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_31
+- id: 32
+  pose:
+    x: -1.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_32
+- id: 33
+  pose:
+    x: 0.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_33
+- id: 34
+  pose:
+    x: 1.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_34
+- id: 35
+  pose:
+    x: 2.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_35
+- id: 36
+  pose:
+    x: 3.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_36
+- id: 37
+  pose:
+    x: 4.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_37
+- id: 38
+  pose:
+    x: 5.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_38
+- id: 39
+  pose:
+    x: 6.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_39
+- id: 40
+  pose:
+    x: 7.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_40
+- id: 41
+  pose:
+    x: 8.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_41
+- id: 42
+  pose:
+    x: 9.0
+    y: -8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_42
+- id: 43
+  pose:
+    x: -9.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_43
+- id: 44
+  pose:
+    x: -8.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_44
+- id: 45
+  pose:
+    x: -7.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_45
+- id: 46
+  pose:
+    x: -6.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_46
+- id: 47
+  pose:
+    x: -5.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_47
+- id: 48
+  pose:
+    x: -4.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_48
+- id: 49
+  pose:
+    x: -3.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_49
+- id: 50
+  pose:
+    x: -2.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_50
+- id: 51
+  pose:
+    x: -1.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_51
+- id: 52
+  pose:
+    x: 0.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_52
+- id: 53
+  pose:
+    x: 1.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_53
+- id: 54
+  pose:
+    x: 2.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_54
+- id: 55
+  pose:
+    x: 3.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_55
+- id: 56
+  pose:
+    x: 4.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_56
+- id: 57
+  pose:
+    x: 5.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_57
+- id: 58
+  pose:
+    x: 6.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_58
+- id: 59
+  pose:
+    x: 7.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_59
+- id: 60
+  pose:
+    x: 8.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_60
+- id: 61
+  pose:
+    x: 9.0
+    y: -7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_61
+- id: 62
+  pose:
+    x: -9.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_62
+- id: 63
+  pose:
+    x: -8.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_63
+- id: 64
+  pose:
+    x: -7.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_64
+- id: 65
+  pose:
+    x: -6.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_65
+- id: 66
+  pose:
+    x: -5.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_66
+- id: 67
+  pose:
+    x: -4.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_67
+- id: 68
+  pose:
+    x: -3.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_68
+- id: 69
+  pose:
+    x: -2.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_69
+- id: 70
+  pose:
+    x: -1.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_70
+- id: 71
+  pose:
+    x: 0.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_71
+- id: 72
+  pose:
+    x: 1.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_72
+- id: 73
+  pose:
+    x: 2.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_73
+- id: 74
+  pose:
+    x: 3.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_74
+- id: 75
+  pose:
+    x: 4.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_75
+- id: 76
+  pose:
+    x: 5.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_76
+- id: 77
+  pose:
+    x: 6.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_77
+- id: 78
+  pose:
+    x: 7.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_78
+- id: 79
+  pose:
+    x: 8.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_79
+- id: 80
+  pose:
+    x: 9.0
+    y: -6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_80
+- id: 81
+  pose:
+    x: -9.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_81
+- id: 82
+  pose:
+    x: -8.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_82
+- id: 83
+  pose:
+    x: -7.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_83
+- id: 84
+  pose:
+    x: -6.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_84
+- id: 85
+  pose:
+    x: -5.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_85
+- id: 86
+  pose:
+    x: -4.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_86
+- id: 87
+  pose:
+    x: -3.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_87
+- id: 88
+  pose:
+    x: -2.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_88
+- id: 89
+  pose:
+    x: -1.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_89
+- id: 90
+  pose:
+    x: 0.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_90
+- id: 91
+  pose:
+    x: 1.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_91
+- id: 92
+  pose:
+    x: 2.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_92
+- id: 93
+  pose:
+    x: 3.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_93
+- id: 94
+  pose:
+    x: 4.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_94
+- id: 95
+  pose:
+    x: 5.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_95
+- id: 96
+  pose:
+    x: 6.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_96
+- id: 97
+  pose:
+    x: 7.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_97
+- id: 98
+  pose:
+    x: 8.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_98
+- id: 99
+  pose:
+    x: 9.0
+    y: -5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_99
+- id: 100
+  pose:
+    x: -9.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_100
+- id: 101
+  pose:
+    x: -8.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_101
+- id: 102
+  pose:
+    x: -7.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_102
+- id: 103
+  pose:
+    x: -6.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_103
+- id: 104
+  pose:
+    x: -5.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_104
+- id: 105
+  pose:
+    x: -4.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_105
+- id: 106
+  pose:
+    x: -3.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_106
+- id: 107
+  pose:
+    x: -2.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_107
+- id: 108
+  pose:
+    x: -1.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_108
+- id: 109
+  pose:
+    x: 0.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_109
+- id: 110
+  pose:
+    x: 1.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_110
+- id: 111
+  pose:
+    x: 2.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_111
+- id: 112
+  pose:
+    x: 3.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_112
+- id: 113
+  pose:
+    x: 4.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_113
+- id: 114
+  pose:
+    x: 5.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_114
+- id: 115
+  pose:
+    x: 6.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_115
+- id: 116
+  pose:
+    x: 7.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_116
+- id: 117
+  pose:
+    x: 8.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_117
+- id: 118
+  pose:
+    x: 9.0
+    y: -4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_118
+- id: 119
+  pose:
+    x: -9.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_119
+- id: 120
+  pose:
+    x: -8.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_120
+- id: 121
+  pose:
+    x: -7.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_121
+- id: 122
+  pose:
+    x: -6.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_122
+- id: 123
+  pose:
+    x: -5.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_123
+- id: 124
+  pose:
+    x: -4.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_124
+- id: 125
+  pose:
+    x: -3.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_125
+- id: 126
+  pose:
+    x: -2.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_126
+- id: 127
+  pose:
+    x: -1.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_127
+- id: 128
+  pose:
+    x: 0.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_128
+- id: 129
+  pose:
+    x: 1.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_129
+- id: 130
+  pose:
+    x: 2.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_130
+- id: 131
+  pose:
+    x: 3.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_131
+- id: 132
+  pose:
+    x: 4.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_132
+- id: 133
+  pose:
+    x: 5.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_133
+- id: 134
+  pose:
+    x: 6.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_134
+- id: 135
+  pose:
+    x: 7.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_135
+- id: 136
+  pose:
+    x: 8.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_136
+- id: 137
+  pose:
+    x: 9.0
+    y: -3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_137
+- id: 138
+  pose:
+    x: -9.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_138
+- id: 139
+  pose:
+    x: -8.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_139
+- id: 140
+  pose:
+    x: -7.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_140
+- id: 141
+  pose:
+    x: -6.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_141
+- id: 142
+  pose:
+    x: -5.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_142
+- id: 143
+  pose:
+    x: -4.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_143
+- id: 144
+  pose:
+    x: -3.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_144
+- id: 145
+  pose:
+    x: -2.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_145
+- id: 146
+  pose:
+    x: -1.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_146
+- id: 147
+  pose:
+    x: 0.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_147
+- id: 148
+  pose:
+    x: 1.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_148
+- id: 149
+  pose:
+    x: 2.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_149
+- id: 150
+  pose:
+    x: 3.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_150
+- id: 151
+  pose:
+    x: 4.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_151
+- id: 152
+  pose:
+    x: 5.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_152
+- id: 153
+  pose:
+    x: 6.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_153
+- id: 154
+  pose:
+    x: 7.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_154
+- id: 155
+  pose:
+    x: 8.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_155
+- id: 156
+  pose:
+    x: 9.0
+    y: -2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_156
+- id: 157
+  pose:
+    x: -9.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_157
+- id: 158
+  pose:
+    x: -8.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_158
+- id: 159
+  pose:
+    x: -7.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_159
+- id: 160
+  pose:
+    x: -6.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_160
+- id: 161
+  pose:
+    x: -5.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_161
+- id: 162
+  pose:
+    x: -4.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_162
+- id: 163
+  pose:
+    x: -3.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_163
+- id: 164
+  pose:
+    x: -2.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_164
+- id: 165
+  pose:
+    x: -1.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_165
+- id: 166
+  pose:
+    x: 0.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_166
+- id: 167
+  pose:
+    x: 1.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_167
+- id: 168
+  pose:
+    x: 2.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_168
+- id: 169
+  pose:
+    x: 3.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_169
+- id: 170
+  pose:
+    x: 4.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_170
+- id: 171
+  pose:
+    x: 5.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_171
+- id: 172
+  pose:
+    x: 6.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_172
+- id: 173
+  pose:
+    x: 7.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_173
+- id: 174
+  pose:
+    x: 8.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_174
+- id: 175
+  pose:
+    x: 9.0
+    y: -1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_175
+- id: 176
+  pose:
+    x: -9.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_176
+- id: 177
+  pose:
+    x: -8.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_177
+- id: 178
+  pose:
+    x: -7.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_178
+- id: 179
+  pose:
+    x: -6.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_179
+- id: 180
+  pose:
+    x: -5.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_180
+- id: 181
+  pose:
+    x: -4.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_181
+- id: 182
+  pose:
+    x: -3.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_182
+- id: 183
+  pose:
+    x: -2.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_183
+- id: 184
+  pose:
+    x: -1.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_184
+- id: 185
+  pose:
+    x: 1.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_185
+- id: 186
+  pose:
+    x: 2.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_186
+- id: 187
+  pose:
+    x: 3.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_187
+- id: 188
+  pose:
+    x: 4.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_188
+- id: 189
+  pose:
+    x: 5.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_189
+- id: 190
+  pose:
+    x: 6.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_190
+- id: 191
+  pose:
+    x: 7.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_191
+- id: 192
+  pose:
+    x: 8.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_192
+- id: 193
+  pose:
+    x: 9.0
+    y: 0.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_193
+- id: 194
+  pose:
+    x: -9.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_194
+- id: 195
+  pose:
+    x: -8.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_195
+- id: 196
+  pose:
+    x: -7.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_196
+- id: 197
+  pose:
+    x: -6.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_197
+- id: 198
+  pose:
+    x: -5.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_198
+- id: 199
+  pose:
+    x: -4.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_199
+- id: 200
+  pose:
+    x: -3.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_200
+- id: 201
+  pose:
+    x: -2.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_201
+- id: 202
+  pose:
+    x: -1.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_202
+- id: 203
+  pose:
+    x: 0.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_203
+- id: 204
+  pose:
+    x: 1.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_204
+- id: 205
+  pose:
+    x: 2.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_205
+- id: 206
+  pose:
+    x: 3.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_206
+- id: 207
+  pose:
+    x: 4.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_207
+- id: 208
+  pose:
+    x: 5.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_208
+- id: 209
+  pose:
+    x: 6.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_209
+- id: 210
+  pose:
+    x: 7.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_210
+- id: 211
+  pose:
+    x: 8.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_211
+- id: 212
+  pose:
+    x: 9.0
+    y: 1.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_212
+- id: 213
+  pose:
+    x: -9.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_213
+- id: 214
+  pose:
+    x: -8.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_214
+- id: 215
+  pose:
+    x: -7.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_215
+- id: 216
+  pose:
+    x: -6.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_216
+- id: 217
+  pose:
+    x: -5.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_217
+- id: 218
+  pose:
+    x: -4.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_218
+- id: 219
+  pose:
+    x: -3.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_219
+- id: 220
+  pose:
+    x: -2.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_220
+- id: 221
+  pose:
+    x: -1.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_221
+- id: 222
+  pose:
+    x: 0.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_222
+- id: 223
+  pose:
+    x: 1.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_223
+- id: 224
+  pose:
+    x: 2.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_224
+- id: 225
+  pose:
+    x: 3.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_225
+- id: 226
+  pose:
+    x: 4.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_226
+- id: 227
+  pose:
+    x: 5.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_227
+- id: 228
+  pose:
+    x: 6.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_228
+- id: 229
+  pose:
+    x: 7.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_229
+- id: 230
+  pose:
+    x: 8.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_230
+- id: 231
+  pose:
+    x: 9.0
+    y: 2.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_231
+- id: 232
+  pose:
+    x: -9.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_232
+- id: 233
+  pose:
+    x: -8.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_233
+- id: 234
+  pose:
+    x: -7.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_234
+- id: 235
+  pose:
+    x: -6.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_235
+- id: 236
+  pose:
+    x: -5.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_236
+- id: 237
+  pose:
+    x: -4.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_237
+- id: 238
+  pose:
+    x: -3.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_238
+- id: 239
+  pose:
+    x: -2.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_239
+- id: 240
+  pose:
+    x: -1.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_240
+- id: 241
+  pose:
+    x: 0.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_241
+- id: 242
+  pose:
+    x: 1.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_242
+- id: 243
+  pose:
+    x: 2.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_243
+- id: 244
+  pose:
+    x: 3.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_244
+- id: 245
+  pose:
+    x: 4.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_245
+- id: 246
+  pose:
+    x: 5.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_246
+- id: 247
+  pose:
+    x: 6.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_247
+- id: 248
+  pose:
+    x: 7.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_248
+- id: 249
+  pose:
+    x: 8.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_249
+- id: 250
+  pose:
+    x: 9.0
+    y: 3.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_250
+- id: 251
+  pose:
+    x: -9.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_251
+- id: 252
+  pose:
+    x: -8.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_252
+- id: 253
+  pose:
+    x: -7.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_253
+- id: 254
+  pose:
+    x: -6.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_254
+- id: 255
+  pose:
+    x: -5.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_255
+- id: 256
+  pose:
+    x: -4.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_256
+- id: 257
+  pose:
+    x: -3.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_257
+- id: 258
+  pose:
+    x: -2.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_258
+- id: 259
+  pose:
+    x: -1.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_259
+- id: 260
+  pose:
+    x: 0.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_260
+- id: 261
+  pose:
+    x: 1.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_261
+- id: 262
+  pose:
+    x: 2.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_262
+- id: 263
+  pose:
+    x: 3.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_263
+- id: 264
+  pose:
+    x: 4.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_264
+- id: 265
+  pose:
+    x: 5.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_265
+- id: 266
+  pose:
+    x: 6.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_266
+- id: 267
+  pose:
+    x: 7.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_267
+- id: 268
+  pose:
+    x: 8.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_268
+- id: 269
+  pose:
+    x: 9.0
+    y: 4.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_269
+- id: 270
+  pose:
+    x: -9.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_270
+- id: 271
+  pose:
+    x: -8.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_271
+- id: 272
+  pose:
+    x: -7.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_272
+- id: 273
+  pose:
+    x: -6.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_273
+- id: 274
+  pose:
+    x: -5.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_274
+- id: 275
+  pose:
+    x: -4.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_275
+- id: 276
+  pose:
+    x: -3.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_276
+- id: 277
+  pose:
+    x: -2.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_277
+- id: 278
+  pose:
+    x: -1.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_278
+- id: 279
+  pose:
+    x: 0.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_279
+- id: 280
+  pose:
+    x: 1.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_280
+- id: 281
+  pose:
+    x: 2.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_281
+- id: 282
+  pose:
+    x: 3.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_282
+- id: 283
+  pose:
+    x: 4.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_283
+- id: 284
+  pose:
+    x: 5.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_284
+- id: 285
+  pose:
+    x: 6.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_285
+- id: 286
+  pose:
+    x: 7.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_286
+- id: 287
+  pose:
+    x: 8.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_287
+- id: 288
+  pose:
+    x: 9.0
+    y: 5.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_288
+- id: 289
+  pose:
+    x: -9.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_289
+- id: 290
+  pose:
+    x: -8.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_290
+- id: 291
+  pose:
+    x: -7.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_291
+- id: 292
+  pose:
+    x: -6.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_292
+- id: 293
+  pose:
+    x: -5.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_293
+- id: 294
+  pose:
+    x: -4.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_294
+- id: 295
+  pose:
+    x: -3.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_295
+- id: 296
+  pose:
+    x: -2.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_296
+- id: 297
+  pose:
+    x: -1.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_297
+- id: 298
+  pose:
+    x: 0.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_298
+- id: 299
+  pose:
+    x: 1.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_299
+- id: 300
+  pose:
+    x: 2.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_300
+- id: 301
+  pose:
+    x: 3.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_301
+- id: 302
+  pose:
+    x: 4.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_302
+- id: 303
+  pose:
+    x: 5.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_303
+- id: 304
+  pose:
+    x: 6.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_304
+- id: 305
+  pose:
+    x: 7.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_305
+- id: 306
+  pose:
+    x: 8.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_306
+- id: 307
+  pose:
+    x: 9.0
+    y: 6.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_307
+- id: 308
+  pose:
+    x: -9.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_308
+- id: 309
+  pose:
+    x: -8.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_309
+- id: 310
+  pose:
+    x: -7.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_310
+- id: 311
+  pose:
+    x: -6.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_311
+- id: 312
+  pose:
+    x: -5.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_312
+- id: 313
+  pose:
+    x: -4.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_313
+- id: 314
+  pose:
+    x: -3.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_314
+- id: 315
+  pose:
+    x: -2.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_315
+- id: 316
+  pose:
+    x: -1.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_316
+- id: 317
+  pose:
+    x: 0.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_317
+- id: 318
+  pose:
+    x: 1.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_318
+- id: 319
+  pose:
+    x: 2.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_319
+- id: 320
+  pose:
+    x: 3.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_320
+- id: 321
+  pose:
+    x: 4.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_321
+- id: 322
+  pose:
+    x: 5.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_322
+- id: 323
+  pose:
+    x: 6.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_323
+- id: 324
+  pose:
+    x: 7.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_324
+- id: 325
+  pose:
+    x: 8.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_325
+- id: 326
+  pose:
+    x: 9.0
+    y: 7.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_326
+- id: 327
+  pose:
+    x: -9.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_327
+- id: 328
+  pose:
+    x: -8.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_328
+- id: 329
+  pose:
+    x: -7.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_329
+- id: 330
+  pose:
+    x: -6.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_330
+- id: 331
+  pose:
+    x: -5.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_331
+- id: 332
+  pose:
+    x: -4.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_332
+- id: 333
+  pose:
+    x: -3.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_333
+- id: 334
+  pose:
+    x: -2.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_334
+- id: 335
+  pose:
+    x: -1.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_335
+- id: 336
+  pose:
+    x: 0.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_336
+- id: 337
+  pose:
+    x: 1.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_337
+- id: 338
+  pose:
+    x: 2.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_338
+- id: 339
+  pose:
+    x: 3.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_339
+- id: 340
+  pose:
+    x: 4.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_340
+- id: 341
+  pose:
+    x: 5.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_341
+- id: 342
+  pose:
+    x: 6.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_342
+- id: 343
+  pose:
+    x: 7.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_343
+- id: 344
+  pose:
+    x: 8.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_344
+- id: 345
+  pose:
+    x: 9.0
+    y: 8.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_345
+- id: 346
+  pose:
+    x: -9.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_346
+- id: 347
+  pose:
+    x: -8.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_347
+- id: 348
+  pose:
+    x: -7.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_348
+- id: 349
+  pose:
+    x: -6.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_349
+- id: 350
+  pose:
+    x: -5.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_350
+- id: 351
+  pose:
+    x: -4.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_351
+- id: 352
+  pose:
+    x: -3.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_352
+- id: 353
+  pose:
+    x: -2.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_353
+- id: 354
+  pose:
+    x: -1.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_354
+- id: 355
+  pose:
+    x: 0.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_355
+- id: 356
+  pose:
+    x: 1.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_356
+- id: 357
+  pose:
+    x: 2.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_357
+- id: 358
+  pose:
+    x: 3.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_358
+- id: 359
+  pose:
+    x: 4.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_359
+- id: 360
+  pose:
+    x: 5.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_360
+- id: 361
+  pose:
+    x: 6.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_361
+- id: 362
+  pose:
+    x: 7.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_362
+- id: 363
+  pose:
+    x: 8.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_363
+- id: 364
+  pose:
+    x: 9.0
+    y: 9.0
+    rot:
+      yaw: 0.0
+  frame_id: map_aruco_364

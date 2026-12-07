@@ -1,0 +1,284 @@
+stage: 2
+seed: 42
+frame_id: map
+aruco_map_bounds_m:
+- -9.18
+- 9.18
+line_yaw_rad: -2.984445
+line_length_m: 7.865879
+segment_lengths_m:
+- 4.492659
+- 3.377189
+bend_angle_deg: 3.677
+face_sign: 1
+color_counts:
+  black: 7
+  brown: 1
+  red: 4
+towers:
+- id: 1
+  name: tower_1
+  base_center:
+    x: 1.409799
+    y: -2.429172
+    z: 0.0
+  tower_yaw_rad: -2.95691
+  front_yaw_rad: 0.184682
+  front_yaw_deg: 10.582
+  front_normal:
+    x: 0.982995
+    y: 0.183634
+  insulators:
+  - position: 1
+    name: insulator_t1_p1_red
+    color: red
+    color_ru: Красный
+    state: Дефект
+    model_name: lep_insulator_red
+    mount_xyz:
+    - 1.299619
+    - -1.839375
+    - 1.2
+    bottom_xyz: &id001
+    - 1.299619
+    - -1.839375
+    - 1.05
+  - position: 2
+    name: insulator_t1_p2_brown
+    color: brown
+    color_ru: Коричневый
+    state: Износ
+    model_name: lep_insulator_brown
+    mount_xyz:
+    - 1.51998
+    - -3.018969
+    - 1.2
+    bottom_xyz: &id003
+    - 1.51998
+    - -3.018969
+    - 1.05
+  - position: 3
+    name: insulator_t1_p3_black
+    color: black
+    color_ru: Чёрный
+    state: Исправен
+    model_name: lep_insulator_black
+    mount_xyz:
+    - 1.51998
+    - -3.018969
+    - 0.9
+    bottom_xyz: &id005
+    - 1.51998
+    - -3.018969
+    - 0.75
+  - position: 4
+    name: insulator_t1_p4_black
+    color: black
+    color_ru: Чёрный
+    state: Исправен
+    model_name: lep_insulator_black
+    mount_xyz:
+    - 1.299619
+    - -1.839375
+    - 0.9
+    bottom_xyz: &id007
+    - 1.299619
+    - -1.839375
+    - 0.75
+- id: 2
+  name: tower_2
+  base_center:
+    x: -3.00646
+    y: -3.254178
+    z: 0.0
+  tower_yaw_rad: -2.988995
+  front_yaw_rad: 0.152598
+  front_yaw_deg: 8.743
+  front_normal:
+    x: 0.988379
+    y: 0.152007
+  insulators:
+  - position: 1
+    name: insulator_t2_p1_black
+    color: black
+    color_ru: Чёрный
+    state: Исправен
+    model_name: lep_insulator_black
+    mount_xyz:
+    - -3.097664
+    - -2.66115
+    - 1.2
+    bottom_xyz: &id002
+    - -3.097664
+    - -2.66115
+    - 1.05
+  - position: 2
+    name: insulator_t2_p2_black
+    color: black
+    color_ru: Чёрный
+    state: Исправен
+    model_name: lep_insulator_black
+    mount_xyz:
+    - -2.915256
+    - -3.847205
+    - 1.2
+    bottom_xyz: &id004
+    - -2.915256
+    - -3.847205
+    - 1.05
+  - position: 3
+    name: insulator_t2_p3_black
+    color: black
+    color_ru: Чёрный
+    state: Исправен
+    model_name: lep_insulator_black
+    mount_xyz:
+    - -2.915256
+    - -3.847205
+    - 0.9
+    bottom_xyz: &id006
+    - -2.915256
+    - -3.847205
+    - 0.75
+  - position: 4
+    name: insulator_t2_p4_red
+    color: red
+    color_ru: Красный
+    state: Дефект
+    model_name: lep_insulator_red
+    mount_xyz:
+    - -3.097664
+    - -2.66115
+    - 0.9
+    bottom_xyz: &id008
+    - -3.097664
+    - -2.66115
+    - 0.75
+- id: 3
+  name: tower_3
+  base_center:
+    x: -6.359154
+    y: -3.660192
+    z: 0.0
+  tower_yaw_rad: -3.021079
+  front_yaw_rad: 0.120514
+  front_yaw_deg: 6.905
+  front_normal:
+    x: 0.992747
+    y: 0.120222
+  insulators:
+  - position: 1
+    name: insulator_t3_p1_red
+    color: red
+    color_ru: Красный
+    state: Дефект
+    model_name: lep_insulator_red
+    mount_xyz:
+    - -6.431288
+    - -3.064543
+    - 1.2
+    bottom_xyz: &id009
+    - -6.431288
+    - -3.064543
+    - 1.05
+  - position: 2
+    name: insulator_t3_p2_black
+    color: black
+    color_ru: Чёрный
+    state: Исправен
+    model_name: lep_insulator_black
+    mount_xyz:
+    - -6.287021
+    - -4.25584
+    - 1.2
+    bottom_xyz: &id010
+    - -6.287021
+    - -4.25584
+    - 1.05
+  - position: 3
+    name: insulator_t3_p3_red
+    color: red
+    color_ru: Красный
+    state: Дефект
+    model_name: lep_insulator_red
+    mount_xyz:
+    - -6.287021
+    - -4.25584
+    - 0.9
+    bottom_xyz: &id011
+    - -6.287021
+    - -4.25584
+    - 0.75
+  - position: 4
+    name: insulator_t3_p4_black
+    color: black
+    color_ru: Чёрный
+    state: Исправен
+    model_name: lep_insulator_black
+    mount_xyz:
+    - -6.431288
+    - -3.064543
+    - 0.9
+    bottom_xyz: &id012
+    - -6.431288
+    - -3.064543
+    - 0.75
+spans:
+- id: 1
+  name: lep_span_1
+  from_tower: 1
+  to_tower: 2
+  model_pose:
+    x: -0.798331
+    y: -2.841675
+    z: 0.0
+  wires:
+  - position: 1
+    start_xyz: *id001
+    end_xyz: *id002
+    length_m: 4.473412
+    sag_m: 0.111835
+  - position: 2
+    start_xyz: *id003
+    end_xyz: *id004
+    length_m: 4.511906
+    sag_m: 0.112798
+  - position: 3
+    start_xyz: *id005
+    end_xyz: *id006
+    length_m: 4.511906
+    sag_m: 0.112798
+  - position: 4
+    start_xyz: *id007
+    end_xyz: *id008
+    length_m: 4.473412
+    sag_m: 0.111835
+- id: 2
+  name: lep_span_2
+  from_tower: 2
+  to_tower: 3
+  model_pose:
+    x: -4.682807
+    y: -3.457185
+    z: 0.0
+  wires:
+  - position: 1
+    start_xyz: *id002
+    end_xyz: *id009
+    length_m: 3.357942
+    sag_m: 0.083949
+  - position: 2
+    start_xyz: *id004
+    end_xyz: *id010
+    length_m: 3.396437
+    sag_m: 0.084911
+  - position: 3
+    start_xyz: *id006
+    end_xyz: *id011
+    length_m: 3.396437
+    sag_m: 0.084911
+  - position: 4
+    start_xyz: *id008
+    end_xyz: *id012
+    length_m: 3.357942
+    sag_m: 0.083949

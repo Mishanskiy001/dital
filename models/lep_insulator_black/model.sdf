@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="lep_insulator_black">
+    <static>true</static>
+    <link name="insulator_link">
+      <visual name="insulator_visual">
+        <geometry>
+          <mesh>
+            <uri>model://lep_insulator_black/meshes/lep_insulator_black.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <collision name="insulator_collision">
+        <pose>0 0 -0.075 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.05</radius>
+            <length>0.15</length>
+          </cylinder>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

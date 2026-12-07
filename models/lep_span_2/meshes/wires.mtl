@@ -1,0 +1,8 @@
+# Dark matte aluminum/steel power line cable (Ogre 1.x & Ogre 2.x)
+newmtl wire_mat
+Ka 0.120000 0.120000 0.130000
+Kd 0.160000 0.160000 0.170000
+Ks 0.080000 0.080000 0.080000
+Ns 20.000000
+d 1.000000
+illum 2

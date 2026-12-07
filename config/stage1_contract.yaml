@@ -1,0 +1,73 @@
+stage: 1
+platform: klever5_ros2_jazzy_gz_harmonic
+packages:
+  clover2_sim: /home/pi/clover2-dev/install/clover2_sim/share/clover2_sim
+  clover2_gz_sim: /home/pi/clover2-dev/install/clover2_gz_sim/share/clover2_gz_sim
+  clover2_description: /home/pi/clover2-dev/install/clover2_description/share/clover2_description
+  clover2_bringup: /home/pi/clover2-dev/install/clover2_bringup/share/clover2_bringup
+  clover2_map: /home/pi/clover2-dev/install/clover2_map/share/clover2_map
+aruco_map:
+  name: nto_stage1_map
+  filename: nto_stage1_map.yaml
+  frame_id: map
+  dict: 4X4_1000
+  default_size_m: 0.36
+  center_size_m: 0.12
+  center_xy_m:
+  - -0.055
+  - 0.0
+  board_size_m: 20.48
+  texture_px: 4096
+  marker_coverage_m: 18.36
+  model_name: aruco_field_16x16
+  world_file: clover2_aruco.sdf
+cameras:
+  main_camera:
+    body_frame: main_camera_body_link
+    optical_frame: main_camera_link
+    expected_xyz_base_link:
+    - 0.055
+    - 0.0
+    - 0.0
+    expected_optical_z_in_base_link:
+    - 0.0
+    - 0.0
+    - -1.0
+    expected_optical_y_in_base_link:
+    - 1.0
+    - 0.0
+    - 0.0
+    width: 640
+    height: 480
+    horizontal_fov_rad: 1.8
+  front_camera:
+    body_frame: front_camera_body_link
+    optical_frame: front_camera_link
+    expected_xyz_base_link:
+    - 0.085
+    - 0.0
+    - -0.0085
+    expected_optical_z_in_base_link:
+    - 1.0
+    - 0.0
+    - 0.0
+    expected_optical_y_in_base_link:
+    - 0.0
+    - 0.0
+    - -1.0
+    width: 640
+    height: 480
+    horizontal_fov_rad: 1.8
+camera_launch_inspection:
+  file: /home/pi/clover2-dev/install/clover2_gz_sim/share/clover2_gz_sim/launch/sensing/camera.launch.xml
+  modified: false
+  detected_topic_hints:
+  - camera_info
+  - $(var gz_camera_info
+  - $(var gz_image
+  - Camera frame_id in image
+  - camera_image
+  - gz_camera_info
+  - gz_image
+  - ~/camera_info
+  - ~/image_raw

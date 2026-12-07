@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.nto_stage1.bak
+.venv/
+venv/
+*.log
+/tmp/
+.DS_Store

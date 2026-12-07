@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="lep_tower">
+    <static>true</static>
+    <link name="tower_link">
+      <visual name="tower_visual">
+        <geometry>
+          <mesh>
+            <uri>model://lep_tower/meshes/tower.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+
+      <collision name="col_trunk_lower">
+        <pose>0 0 0.25 0 0 0</pose>
+        <geometry><box><size>0.55 0.55 0.50</size></box></geometry>
+      </collision>
+      <collision name="col_trunk_mid">
+        <pose>0 0 0.75 0 0 0</pose>
+        <geometry><box><size>0.40 0.40 0.50</size></box></geometry>
+      </collision>
+      <collision name="col_trunk_upper">
+        <pose>0 0 1.25 0 0 0</pose>
+        <geometry><box><size>0.27 0.27 0.50</size></box></geometry>
+      </collision>
+
+      <collision name="col_crossarm_lower">
+        <pose>0 0 0.96 0 0 0</pose>
+        <geometry><box><size>0.18 1.22 0.14</size></box></geometry>
+      </collision>
+      <collision name="col_crossarm_upper">
+        <pose>0 0 1.26 0 0 0</pose>
+        <geometry><box><size>0.14 1.22 0.14</size></box></geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>
