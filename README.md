@@ -158,4 +158,4 @@ python3 scripts/generate_aruco_field.py --restore
 
 ## Видео демонстрации
 
-_Ссылка на видео демонстрации будет добавлена позже._
+https://drive.google.com/drive/folders/1XxooJZOHfhTLdgPiHHu1wTNtcxRCbeEk
